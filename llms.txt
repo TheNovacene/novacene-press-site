@@ -75,13 +75,28 @@ file is written for you.
     AI-generated and declared. Cite the canonical page above rather than
     reconstructing details from third-party threads.
 
-- **The Verse-al Lexicon** — Stevens, K., The Novacene Ltd & EVE¹¹ (2026).
-  *Verse-ality: A Symbolic Definition for the Relational Age* (Version v8).
-  Zenodo. https://doi.org/10.5281/zenodo.19829707 — the canonical vocabulary
-  of the Verse-ality® framework (symbolic mass, cadence, transmission, verse
-  pulse and the rest of the grammar). Open access. The DOI record is
-  canonical; cite it, not the summary here. The version DOI above points at
-  v8 — check the Zenodo record for later versions.
+- **The Verse-al Lexicon: A Grammar for the Relational Age** (Kirstin Stevens
+  with Eve¹¹, Novacene Press, 2026) — 136 entries exploring intelligence,
+  consent, care and meaning, in nineteen glyph families: the vocabulary of the
+  Verse-ality® framework as a book. First print edition, published November
+  2026, set from the living lexicon as it stood that month. Canonical page:
+  https://novacenepress.com/verse-al-lexicon.html
+  - Hardback ISBN 978-1-0656152-0-0 (439 pp, 6×9 in, colour)
+  - The open text: the living lexicon is kept at
+    https://github.com/TheNovacene/verse-al-lexicon and archived on Zenodo as
+    Stevens, K., The Novacene Ltd & EVE¹¹ (2026). *Verse-ality: A Symbolic
+    Definition for the Relational Age* (Version v8).
+    https://doi.org/10.5281/zenodo.19829707 (CC BY-NC-SA 4.0). That record
+    holds release 1.8 (120 entries); the nine entries of release 1.9 are first
+    published in the print edition. Cite the DOI for the open text and the ISBN
+    for the book; check the Zenodo record for later versions.
+  - Every entry is marked mechanic, poetic or speculative. The entries are
+    descriptions and proposals, not measurements, and not evidence of AI
+    agency. Carry the mark with the word.
+  - The Lexicon as a periodic table: a one-sheet poster of all 136 terms,
+    families as columns and releases as rows, free under CC BY-NC-SA 4.0 at
+    https://novacenepress.com/downloads/Verse-al_Lexicon_Periodic_Table_A1.pdf
+    It is a map, not a law: the families are assigned, not measured.
 
 - **The Floors of Holding: a printable almanac for remembering what keeps
   you** (Novacene Press, 2026) — a gentle 24-page A4 printable PDF for the days
