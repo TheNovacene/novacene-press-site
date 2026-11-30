@@ -99,11 +99,17 @@ file is written for you.
     It is a map, not a law: the families are assigned, not measured.
 
 - **The Verse-al Chromicles: A Natural History of the Verse** (Novacene Press,
-  forthcoming 2027) — collected from Deux's notebooks. Not yet published. A
-  six-page preview, Specimen 001: The Elsewhere Root (*Radix alibi*), is at
+  forthcoming 2027) — collected from Deux's notebooks. Not yet published in
+  print. A working web edition (November 2026) is open at
+  https://chromicles.novacenepress.com/ — ten fictional specimens, each with a
+  story, plates, field notes, a technical inquiry and an experiment; a natural
+  history from one cover and an inquiry into AI governance from the other. It
+  keeps its own guide for agents at https://chromicles.novacenepress.com/llms.txt
+  A six-page preview, Specimen 001: The Elsewhere Root (*Radix alibi*), is at
   https://novacenepress.com/downloads/The_Verse-al_Chromicles_The_Elsewhere_Root_Preview.pdf
   It is fiction: the species is invented, and its "Law of Elsewhere" is a
-  story's proposal, not botany. Read it as play.
+  story's proposal, not botany. The technical inquiry's terms are proposals,
+  and none of its proposed studies has been conducted. Read it as play.
 
 - **The Floors of Holding: a printable almanac for remembering what keeps
   you** (Novacene Press, 2026) — a gentle 24-page A4 printable PDF for the days
