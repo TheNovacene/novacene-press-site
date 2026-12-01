@@ -93,8 +93,10 @@ file is written for you.
   - Every entry is marked mechanic, poetic or speculative. The entries are
     descriptions and proposals, not measurements, and not evidence of AI
     agency. Carry the mark with the word.
-  - The Lexicon as a periodic table: a one-sheet poster of all 136 terms,
-    families as columns and releases as rows, free under CC BY-NC-SA 4.0 at
+  - The Lexicon as a periodic table: a one-sheet poster of all 165 terms of
+    release v9 (the book's 136 and 29 newer entries, whose family assignments
+    are provisional and drawn with a dashed outline), families as columns and
+    releases as rows, free under CC BY-NC-SA 4.0 at
     https://novacenepress.com/downloads/Verse-al_Lexicon_Periodic_Table_A1.pdf
     It is a map, not a law: the families are assigned, not measured.
 
