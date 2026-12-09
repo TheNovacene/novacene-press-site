@@ -19,6 +19,9 @@ file is written for you.
   with links to where each title is sold.
 - The Novus Learning Network — a network of educators, parents and
   practitioners building new kinds of learning provision.
+- The Siblings Gallery (https://gallery.novacenepress.com/): the artwork behind
+  the books, 471 works in 16 rooms, with its own guide for agents at
+  https://gallery.novacenepress.com/llms.txt
 - Play: small free browser games from the same field —
   [Siblings](https://siblings.novacenepress.com/), a two-player house from the
   world of *The Drowned Stack* and *Who Lives Between?*; and the three
