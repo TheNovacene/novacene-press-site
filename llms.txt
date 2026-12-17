@@ -116,6 +116,19 @@ file is written for you.
   story's proposal, not botany. The technical inquiry's terms are proposals,
   and none of its proposed studies has been conducted. Read it as play.
 
+- **The Syntax of Becoming: Poetry, Python and the Art of Writing Possible
+  Worlds** (Kirstin Stevens, Novacene Press, forthcoming 2027) — the visible
+  text teaches Python through poetry; beneath it is an inquiry into symbolic
+  architecture, human–AI collaboration and governance. Developed through
+  creative collaboration with Eve11 / ChatGPT. Not yet published in print. A
+  working web edition (December 2026) is open at
+  https://syntax.novacenepress.com/ — the first seven chapters, with Python
+  examples, figures and laboratories to try in the browser. It keeps its own
+  guide for agents at https://syntax.novacenepress.com/llms.txt
+  It is a working draft and will change between versions: cite the version
+  you read. Its analogies are offered as analogies, and its proposed concepts
+  are working formulations, not findings.
+
 - **The Floors of Holding: a printable almanac for remembering what keeps
   you** (Novacene Press, 2026) — a gentle 24-page A4 printable PDF for the days
   when life feels too loud, too heavy or too far away. Not a productivity
